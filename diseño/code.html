@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vitalis | Professional Healthcare &amp; Wellness</title>
+<meta content="Elevate your well-being with Vitalis. Expert healthcare and holistic wellness solutions tailored for you." name="description"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#5a8f8d", // Muted Teal
+                        secondary: "#c4a46a", // Earthy Gold
+                        accent: "#99bc9e", // Sage Green
+                        "background-light": "#fdfdfb",
+                        "background-dark": "#0f1716",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            }
+        }
+        .bg-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(90, 143, 141, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 dark:text-slate-200 bg-background-light dark:bg-background-dark bg-pattern">
+<nav class="sticky top-0 z-50 w-full backdrop-blur-md bg-white/80 dark:bg-background-dark/80 border-b border-slate-100 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center gap-3">
+<img alt="Vitalis Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjCxXcrjJxNsSlLyiVmhDsaUGx6-copBYCXQHTdonBmAiNHTEjPaaNCYw4D6e4SQmEpRqpmRa5tCky4r8x7xOwRTEDJyWuhwc1L6M0DcqHHs0WyB7FLCXjdoLAdeOGb72aJPOQNsrVRtLUPyvkGUwavUK90eVJjNsFIAbPPjVypbl0_8qhQFmmEZLlvDTZiYa642bfOABcOBj3LbGWP-J5WQCu-OuuzaipT70n9PKva-HUOKxeEOMAORjKq18W8piZ6i4_PeffAAM"/>
+</div>
+<div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+<a class="hover:text-primary transition-colors" href="#services">Services</a>
+<a class="hover:text-primary transition-colors" href="#results">Results</a>
+<a class="hover:text-primary transition-colors" href="#testimonials">Success Stories</a>
+<a class="hover:text-primary transition-colors" href="#team">Our Experts</a>
+<a class="bg-primary hover:bg-opacity-90 text-white px-6 py-2.5 rounded shadow-sm transition-all" href="#consultation">Book Consultation</a>
+</div>
+<button class="md:hidden text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<header class="relative overflow-hidden py-16 lg:py-24">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-8">
+<div>
+<span class="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-primary font-semibold text-sm tracking-wide uppercase mb-4">Rejuvenate Your Vitality</span>
+<h1 class="text-5xl lg:text-7xl font-display font-semibold leading-tight text-slate-900 dark:text-white">
+                            Personalized Wellness for a <span class="italic text-secondary">Balanced Life</span>
+</h1>
+<p class="mt-6 text-xl text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+                            Vitalis brings together expert clinical care and holistic practices to help you achieve lasting health and inner peace. Experience professional healthcare reimagined.
+                        </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<div class="flex items-center gap-2 text-sm text-slate-500">
+<span class="material-symbols-outlined text-accent">check_circle</span>
+<span>Certified Practitioners</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-500">
+<span class="material-symbols-outlined text-accent">check_circle</span>
+<span>Evidence-Based Care</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-slate-500">
+<span class="material-symbols-outlined text-accent">check_circle</span>
+<span>Holistic Approach</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="bg-white dark:bg-slate-900 p-8 rounded-2xl shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<h3 class="text-2xl font-display font-semibold mb-6">Start Your Journey</h3>
+<form action="#" class="space-y-4">
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Full Name</label>
+<input class="w-full px-4 py-3 rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-primary focus:border-primary" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Email Address</label>
+<input class="w-full px-4 py-3 rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-primary focus:border-primary" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1">Interested Service</label>
+<select class="w-full px-4 py-3 rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:ring-primary focus:border-primary">
+<option>Holistic Consultations</option>
+<option>Nutritional Therapy</option>
+<option>Skin Rejuvenation</option>
+<option>Mental Wellness</option>
+</select>
+</div>
+<button class="w-full bg-primary text-white py-4 rounded-lg font-semibold text-lg hover:shadow-lg transition-all transform hover:-translate-y-0.5" type="submit">
+                                Capture My Free Plan
+                            </button>
+<p class="text-[10px] text-center text-slate-400 mt-4">
+                                By submitting, you agree to our Privacy Policy. No spam, ever.
+                            </p>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -z-10 top-0 right-0 w-1/3 h-full opacity-10 dark:opacity-5">
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M44.7,-76.4C58.3,-69.2,70,-58.5,78.2,-45.5C86.4,-32.5,91.2,-17.2,90.4,-2.2C89.7,12.8,83.4,27.5,74.5,40.1C65.5,52.6,53.8,63,40.4,70.1C27,77.2,11.9,81,-3.2,85.6C-18.4,90.3,-33.6,95.7,-46.9,90.6C-60.2,85.5,-71.5,70,-79.1,54.1C-86.7,38.2,-90.6,22,-89.4,6.1C-88.3,-9.8,-82,-25.3,-72.6,-38.7C-63.3,-52.1,-50.8,-63.4,-37,-70.5C-23.2,-77.6,-8.1,-80.6,3.4,-86C14.8,-91.3,28.2,-99.1,44.7,-76.4Z" fill="#5a8f8d" transform="translate(100 100)"></path>
+</svg>
+</div>
+</header>
+<section class="py-24 bg-white dark:bg-slate-900/50" id="services">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-4xl font-display font-bold text-slate-900 dark:text-white mb-4">Comprehensive Wellness Solutions</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400">Our multidisciplinary team addresses your health from every angle, ensuring a balanced and vital life.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group relative overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-800 aspect-[3/4] transition-all duration-500 hover:shadow-2xl">
+<img alt="Clinical Wellness" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU16CmPu1rjlLa-3bEI9SCAK8pzB-BVB20OZSCvsuUF5El7LoTUPPMzHOYKkVxLZJgjr3DUrWCbhafnCT1cb7X9QLz9RgrNCMUjqQvkUYhiDJnqUVaD3QvE85Rt9MAYUudqc-hMrUY_ciwazy5sjO6pCECem374siY1rVrcadf1cmf-h_v83W0g4x3rL9R_C3gyzxawfNz1U-ujRbwTvWPbRbr3mvCn3hw8T-OTaKZRBzt-4smumx0zXaaojBDZ_GBNfdRercwP4w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transform transition-transform duration-500 group-hover:-translate-y-2">
+<div class="mb-4 inline-flex items-center justify-center px-3 py-1 bg-primary/20 backdrop-blur-md rounded text-primary text-[10px] font-bold uppercase tracking-widest border border-primary/30">Clinical</div>
+<h3 class="text-xl font-bold text-white mb-2">Clinical Wellness</h3>
+<p class="text-white/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">Evidence-based assessments and chronic health management with a preventative focus.</p>
+<div class="mt-4 h-0.5 w-12 bg-primary group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-800 aspect-[3/4] transition-all duration-500 hover:shadow-2xl">
+<img alt="Skin &amp; Body" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRTPVmihi7R4SlgKt8VMfGHs7Ny2PJ1TJYBu6oBnS7_OfPslVcuVwLJ2yy5yFIuaHufhzLW4nUJKEn2Hb3hiAuwXt_UKUVGd5r20kToT00IV8OKMj5uPAc9N4HjSY0S5_FFmgDYw2P9BoLotskyMuEqe61TGfhpmjShwY3kaWNu2I_LI0ebPMIeOLMD1gQGTsiRLNMFF9Ae7zTx0Aq1HirrQGhFHrQHmAAlqFe5u5xNxUGUSQmdIAo432zSNPR7e-G8U45u8h-H-g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transform transition-transform duration-500 group-hover:-translate-y-2">
+<div class="mb-4 inline-flex items-center justify-center px-3 py-1 bg-secondary/20 backdrop-blur-md rounded text-secondary text-[10px] font-bold uppercase tracking-widest border border-secondary/30">Aesthetics</div>
+<h3 class="text-xl font-bold text-white mb-2">Skin &amp; Body</h3>
+<p class="text-white/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">Natural rejuvenation treatments designed to enhance your natural beauty and restore radiance.</p>
+<div class="mt-4 h-0.5 w-12 bg-secondary group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-800 aspect-[3/4] transition-all duration-500 hover:shadow-2xl">
+<img alt="Mental Harmony" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9yh5xBZlauocDQyFzhL1T-VxZte65keuJQ8ric38plsnIPiH-AvtTNpU7xhAP8FigMycnW2DoTA3lyLZBrvYjPWTRKVN3RL0-WsxgvlT8A60XtR4tRWQE0EwLIQF226oaAeGPnu2CuySbls85yEWJMugkvsFILmXgo4LDs-_WQyyNqwrShg5M_GSx-5CQr8mmnMuc8eotk4ar2N90MbZAnPJMyfihlWJWufjNAQ9AmzU9yeGEXCEdu4-ZHiCMhm4nClRzPGdHzjQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transform transition-transform duration-500 group-hover:-translate-y-2">
+<div class="mb-4 inline-flex items-center justify-center px-3 py-1 bg-accent/20 backdrop-blur-md rounded text-accent text-[10px] font-bold uppercase tracking-widest border border-accent/30">Mindset</div>
+<h3 class="text-xl font-bold text-white mb-2">Mental Harmony</h3>
+<p class="text-white/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">Specialized support for stress, anxiety, and performance coaching to align your mind.</p>
+<div class="mt-4 h-0.5 w-12 bg-accent group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl bg-slate-100 dark:bg-slate-800 aspect-[3/4] transition-all duration-500 hover:shadow-2xl">
+<img alt="Nutritional Therapy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfD_FpTrViM_JWcTj8AsXl_3VFlnrBk4XtxXmlLQGdP9FDbq7QBAfC5Rs4HIIhBDSvP_xstJPbSUqTeGcL6h4_ITY7jJtF2nLbu6p_q_hm-EDVEquFCKAYcUHnKVAPWq8AlLQWoxnzXTczRzYyp8QZtsHEhGLyWzzkA-GYwSoLKtyHiNPwOn3tBiQ-dVSMOlPP0_L-DQ-uFn5bWP12dJ8sQC7AhRNN7qCWkQB6kCATK19GUD3rgCPEcUO7REBp7_MRauAA_ebIAMo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full transform transition-transform duration-500 group-hover:-translate-y-2">
+<div class="mb-4 inline-flex items-center justify-center px-3 py-1 bg-primary/20 backdrop-blur-md rounded text-primary text-[10px] font-bold uppercase tracking-widest border border-primary/30">Biohacking</div>
+<h3 class="text-xl font-bold text-white mb-2">Nutritional Therapy</h3>
+<p class="text-white/80 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">Personalized dietary protocols that fuel your specific biology and lifestyle goals.</p>
+<div class="mt-4 h-0.5 w-12 bg-primary group-hover:w-full transition-all duration-500"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 overflow-hidden" id="results">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-display font-bold text-slate-900 dark:text-white mb-6">Real Results, Tangible Change</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-8 leading-relaxed">
+                        At Vitalis, we track progress through more than just numbers. Whether it's skin vitality, metabolic health, or mental clarity, our results speak for themselves.
+                    </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">done</span>
+<div>
+<h4 class="font-bold">Precision Monitoring</h4>
+<p class="text-sm text-slate-500">Advanced biometrics to track your internal health evolution.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1">done</span>
+<div>
+<h4 class="font-bold">Visible Rejuvenation</h4>
+<p class="text-sm text-slate-500">Noticeable differences in energy levels and physical appearance within 12 weeks.</p>
+</div>
+</li>
+</ul>
+<a class="inline-flex items-center text-primary font-bold group" href="#">
+                        View clinical case studies 
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="relative group">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="aspect-[4/5] bg-slate-200 dark:bg-slate-800 rounded-2xl overflow-hidden relative shadow-lg">
+<img alt="Before treatment" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXpFnojbazKB_9alqFSTRSXGLf34PK3isGmmdNVr-WXmWe-3Zly0lEPrTQOT7aGqiILOXCT418LbsY7EU2zycFOa_D2_xSrSEmIowhCYjPaLTlb6k5ma2NQ2INJPPAtNsfJH-5w08jEOdD-UHEs98CpoTLcu0-0FM17SehpvwKZR-EhI2i5jVnj1Tf8kOTx3p-DBKiRxe7Osc_zPmSgiN9EDJJSg7T2_HhkheWcWJEKjBalio5DR2HquKdzR-ZN8CrJGJTMSKlQ6k"/>
+<div class="absolute bottom-4 left-4 px-3 py-1 bg-white/90 dark:bg-black/80 text-[10px] font-bold uppercase rounded">Before</div>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="aspect-[4/5] bg-slate-200 dark:bg-slate-800 rounded-2xl overflow-hidden relative shadow-2xl ring-4 ring-primary/20">
+<img alt="After treatment" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRTPVmihi7R4SlgKt8VMfGHs7Ny2PJ1TJYBu6oBnS7_OfPslVcuVwLJ2yy5yFIuaHufhzLW4nUJKEn2Hb3hiAuwXt_UKUVGd5r20kToT00IV8OKMj5uPAc9N4HjSY0S5_FFmgDYw2P9BoLotskyMuEqe61TGfhpmjShwY3kaWNu2I_LI0ebPMIeOLMD1gQGTsiRLNMFF9Ae7zTx0Aq1HirrQGhFHrQHmAAlqFe5u5xNxUGUSQmdIAo432zSNPR7e-G8U45u8h-H-g"/>
+<div class="absolute bottom-4 left-4 px-3 py-1 bg-primary text-white text-[10px] font-bold uppercase rounded">After 12 Weeks</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-accent/5 dark:bg-slate-900/40" id="testimonials">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-display font-bold">Trusted by Thousands</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6">"Vitalis completely transformed my approach to work-life balance. Their holistic consultation uncovered issues my regular GP missed."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDajgYhjkF_W2ADFfnVuRVyrEhNbVaX_ot9zN3Su9xO5_uHtqAKUJ5faaihxJ34xHzzDEZ8BJySIt4g-sV59tqY0y_RbqVgYahDcA-nuSNYrbqwTk7i05Ox8iT_uwtADKSGESHEZWKkPPGmj7OFd2iNab_jO5i4GU-dSDoAWZ4ri94wteS32Lp5mjK4B9HsjqAICd2F9gMG9Is9Q-T5U1cE1DT-nvcjuJ6_iTvftjEHM9yACTQ-b_1eFWfaJBa06ixMexrVrZuK7rQ"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Sarah Jenkins</h5>
+<p class="text-xs text-slate-500">Corporate Executive</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6">"The nutritional plan was specifically designed for my body type and goals. I've never felt more energetic and focused."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqk0CFolboH6feIwXigjKrWA3AsUR0Z89jr-PGO-cuwveOKzABdbhaEHTlmEQ8yYFJPG1vw2lbQwPw3_JTQLS4FGlLOPKrqWT3Zmkbf6qSBT6UglQuPEIY6HlXoYxVVzIKhy-0Qc0VOchDhMgZxWSTouxm0yLr9nD7gfYGW2gBXYiIEnEvw4LcF5m0WqI1nlHR-U_mlw7Q4sLVePHQUvjUU3lk9gR-LfhG6MzDxs4F1oHtHR5L1a9mA4jf35cVbMwvFNJd6le91VU"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Marcus Thompson</h5>
+<p class="text-xs text-slate-500">Professional Athlete</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6">"A truly professional environment. The team doesn't just treat symptoms; they treat the person. Highly recommended."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrYxUr2JHOl_DIkEaGbsWAiY91GMT3kzpSgxgvDeD5j56Fm9cyyta6hEglmneoRp60_zjgvSAKfbtOtidvsYCzBk_BSZpmNqEW3CxRaIDiCECptFaunP5sgaC3aMOb637YvvqwsjBPpb8-4ULQ-9IzLqGfuAKoj1sdcw2MvGtuDvEhMa8nDBKjBPZdNGPnAWZ2ijaUcty1BW4zDoVluei2UR2vEXAVGQjqTEeVnPJ3qhUUk8DPP0is1iwpjubyo-yMd0Vh71IYUcM"/>
+</div>
+<div>
+<h5 class="font-bold text-sm">Elena Rodriguez</h5>
+<p class="text-xs text-slate-500">Wellness Blogger</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="team">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+<div class="max-w-xl">
+<h2 class="text-4xl font-display font-bold mb-4">The Minds Behind Your Vitality</h2>
+<p class="text-slate-600 dark:text-slate-400">Our team consists of world-class specialists dedicated to the intersection of science and wellness.</p>
+</div>
+<a class="text-primary font-bold hover:underline" href="#">Join our medical board</a>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-12">
+<div class="group">
+<div class="relative aspect-square rounded-3xl overflow-hidden mb-6 bg-slate-100 dark:bg-slate-800">
+<img alt="Dr. Julian Thorne" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU16CmPu1rjlLa-3bEI9SCAK8pzB-BVB20OZSCvsuUF5El7LoTUPPMzHOYKkVxLZJgjr3DUrWCbhafnCT1cb7X9QLz9RgrNCMUjqQvkUYhiDJnqUVaD3QvE85Rt9MAYUudqc-hMrUY_ciwazy5sjO6pCECem374siY1rVrcadf1cmf-h_v83W0g4x3rL9R_C3gyzxawfNz1U-ujRbwTvWPbRbr3mvCn3hw8T-OTaKZRBzt-4smumx0zXaaojBDZ_GBNfdRercwP4w"/>
+</div>
+<h4 class="text-xl font-bold">Dr. Julian Thorne</h4>
+<p class="text-secondary font-medium text-sm mb-3">Chief Medical Director</p>
+<p class="text-slate-500 text-sm leading-relaxed">Specializing in integrative medicine with over 15 years of clinical excellence.</p>
+</div>
+<div class="group">
+<div class="relative aspect-square rounded-3xl overflow-hidden mb-6 bg-slate-100 dark:bg-slate-800">
+<img alt="Dr. Maya Lin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9yh5xBZlauocDQyFzhL1T-VxZte65keuJQ8ric38plsnIPiH-AvtTNpU7xhAP8FigMycnW2DoTA3lyLZBrvYjPWTRKVN3RL0-WsxgvlT8A60XtR4tRWQE0EwLIQF226oaAeGPnu2CuySbls85yEWJMugkvsFILmXgo4LDs-_WQyyNqwrShg5M_GSx-5CQr8mmnMuc8eotk4ar2N90MbZAnPJMyfihlWJWufjNAQ9AmzU9yeGEXCEdu4-ZHiCMhm4nClRzPGdHzjQ"/>
+</div>
+<h4 class="text-xl font-bold">Dr. Maya Lin</h4>
+<p class="text-secondary font-medium text-sm mb-3">Holistic Dermatologist</p>
+<p class="text-slate-500 text-sm leading-relaxed">Pioneer in biological skincare and systemic wellness treatments.</p>
+</div>
+<div class="group">
+<div class="relative aspect-square rounded-3xl overflow-hidden mb-6 bg-slate-100 dark:bg-slate-800">
+<img alt="Simon Vane" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfD_FpTrViM_JWcTj8AsXl_3VFlnrBk4XtxXmlLQGdP9FDbq7QBAfC5Rs4HIIhBDSvP_xstJPbSUqTeGcL6h4_ITY7jJtF2nLbu6p_q_hm-EDVEquFCKAYcUHnKVAPWq8AlLQWoxnzXTczRzYyp8QZtsHEhGLyWzzkA-GYwSoLKtyHiNPwOn3tBiQ-dVSMOlPP0_L-DQ-uFn5bWP12dJ8sQC7AhRNN7qCWkQB6kCATK19GUD3rgCPEcUO7REBp7_MRauAA_ebIAMo"/>
+</div>
+<h4 class="text-xl font-bold">Simon Vane</h4>
+<p class="text-secondary font-medium text-sm mb-3">Lead Nutritionist</p>
+<p class="text-slate-500 text-sm leading-relaxed">Expert in metabolic health and personalized nutritional protocols.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24" id="consultation">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-primary rounded-[2.5rem] p-12 lg:p-24 relative overflow-hidden text-center text-white">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-accent/20 rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl"></div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="text-4xl lg:text-5xl font-display font-bold mb-6">Ready to Experience True Vitality?</h2>
+<p class="text-lg text-white/80 mb-10 leading-relaxed">Join thousands who have already transformed their health journey with Vitalis. Your first consultation is the first step to your best self.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="bg-white text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 transition-colors" href="#">Book Your Consultation</a>
+<a class="bg-transparent border border-white/30 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors" href="#">Speak to an Advisor</a>
+</div>
+<p class="mt-8 text-sm text-white/60">Limited slots available for new patients this month.</p>
+</div>
+</div>
+</div>
+</section>
+<footer class="py-12 border-t border-slate-100 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<img alt="Vitalis Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsSGl3RhfSdeUQNaoxgHhUR1tkULfjXW4BFmMJexfBVXTc-AMDrENv9LzTftSpvH5d8ZwbwfZRiYsRS7mEupl74nXazn7u57YY7JQ8bhB2rEOHn38HQfrR36tevkp4cNGs5BzrpGhLtVDHaHndGojpnUnSJimXeco3ogHg0pe06Wi6HKQZ84mkqgTVeMVC_GWKAi9VogLIrK84g5Vokb-LgYYygFInThjW7vqmy63SdrOGDGVj2vYfIwEnG8CwA753Taf0tvfSUh0"/>
+</div>
+<div class="flex flex-wrap justify-center gap-8 text-sm font-medium text-slate-500">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Clinical Studies</a>
+<a class="hover:text-primary" href="#">Cookie Policy</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+<div class="mt-12 text-center text-slate-400 text-xs">
+                © 2024 Vitalis Healthcare Group. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>
